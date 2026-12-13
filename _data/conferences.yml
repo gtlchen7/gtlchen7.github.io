@@ -1,13 +1,13 @@
 main:
 
 - title: Best UK PhD Thesis in Robotics
-    authors: Chen Liu
-    conference_short: ARQ 10th Anniversity
-    conference: ARQ
-    #pdf: https://blog.songchen.science/assets/files/MCAA.pdf
-    #web: https://www.softroboticshealth.org.uk/conference-2026/
-    image: assets/img/ukbestphd.png
-    notes: Chen got the best UK thesis in robotics 2024 awarded by the Centre for Advanced Robotics.
+  authors: Chen Liu
+  conference_short: ARQ 10th Anniversity
+  conference: ARQ
+  #pdf: https://blog.songchen.science/assets/files/MCAA.pdf
+  #web: https://www.softroboticshealth.org.uk/conference-2026/
+  image: assets/img/ukbestphd.png
+  notes: Chen got the best UK thesis in robotics 2024 awarded by the Centre for Advanced Robotics.
 
   - title: Best Poster Presentation at ICRA 2026
     authors: Chen Liu
