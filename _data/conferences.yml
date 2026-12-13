@@ -2,8 +2,8 @@ main:
 
 - title: The Best UK PhD Thesis in Robotics (2024)
     authors: Chen Liu
-    #conference_short: ARQ
-    #conference: ICRA 2026
+    conference_short: ARQ 10 years anniversity
+    conference: ARQ
     #pdf: https://blog.songchen.science/assets/files/MCAA.pdf
     #web: https://www.softroboticshealth.org.uk/conference-2026/
     image: assets/img/ukbest.jpg
