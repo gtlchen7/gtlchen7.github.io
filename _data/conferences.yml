@@ -6,7 +6,7 @@ main:
     #conference: ICRA 2026
     #pdf: https://blog.songchen.science/assets/files/MCAA.pdf
     #web: https://www.softroboticshealth.org.uk/conference-2026/
-    #image: assets/files/ICRA2026.png
+    image: assets/img/ukbest.jpg
     notes: Chen got the best UK thesis in robotics (2024) awarded by the Centre for Advanced Robotics @Queen Mary (ARQ).
 
   - title: Best Poster Presentation at ICRA 2026
